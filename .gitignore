@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# early drafts, not part of this project
+rlll.ipynb
+rl2.ipynb
